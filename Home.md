@@ -1,0 +1,1 @@
+Inventory file have to have groups of hosts called "hosts_allowed" which members will be added to "hosts-allowed" file to allow connection to NameNode
